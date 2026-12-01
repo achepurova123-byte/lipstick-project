@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /config/
+Disallow: /login.php
+Disallow: /register.php
+Allow: /
+
+Sitemap: http://localhost/lipstick/sitemap.xml
