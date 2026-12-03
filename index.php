@@ -157,7 +157,7 @@ if (strpos($request_uri, 'ne-takaya-stranica') !== false || strpos($request_uri,
     </div>
 </section>
 <!-- Это тестовое изменение для проверки Git -->
-
+<!-- Проверка pull -->
 <!-- СЮДА ПОДГРУЖАЕТСЯ КАТАЛОГ -->
 <main id="app"></main>
 
